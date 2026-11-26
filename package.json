@@ -1,0 +1,27 @@
+{
+  "name": "square-site-v1",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Site vitrine Square — hébergement cloud calédonien (VPS LXC, VPS complet, support).",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "npm run build && npm start",
+    "start": "node server/index.js",
+    "pm2:start": "npm run build && pm2 start ecosystem.config.cjs",
+    "pm2:restart": "npm run build && pm2 restart ecosystem.config.cjs",
+    "pm2:stop": "pm2 stop ecosystem.config.cjs",
+    "pm2:logs": "pm2 logs square-site"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "@fontsource-variable/inter": "^5.1.1",
+    "vite": "^6.0.7"
+  }
+}
