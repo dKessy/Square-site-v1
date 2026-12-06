@@ -8,8 +8,9 @@
     "node": ">=20"
   },
   "scripts": {
-    "dev": "vite",
-    "build": "vite build",
+    "pages": "node scripts/build-pages.mjs",
+    "dev": "npm run pages && vite",
+    "build": "npm run pages && vite build",
     "preview": "npm run build && npm start",
     "start": "node server/index.js",
     "pm2:start": "npm run build && pm2 start ecosystem.config.cjs",

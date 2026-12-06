@@ -8,17 +8,25 @@ Outils : **Vite** (développement et build), **Node.js + Express** (serveur de p
 
 ## Pages
 
-| Page | Fichier | Contenu |
-|---|---|---|
-| Accueil | `index.html` | Toutes les sections de la maquette, dans l’ordre |
-| VPS LXC et VPS complet | `lxc-vps.html` | Offres MICRO1G / 2G / 4G, comparatif LXC ou VPS, solutions, rappel |
-| Support technique | `support.html` | Support humain, engagements, formulaire de rappel |
-| À propos | `a-propos.html` | Le cloud calédonien, engagements, le fil Square, rappel |
-| Erreur 404 | `404.html` | Page introuvable |
+- **Accueil** (`index.html`) : toutes les sections de la maquette d’accueil. Elles sont écrites dans `partials/sections/`.
+- **Pages intérieures** : 25 pages, une par frame « Square / … » du fichier Figma :
+  choisir, vm, lxc, micro1g, micro2g, micro4g, site-web, mails, domaines, support, contact, rappel,
+  square (à propos), histoire-2022, histoire-2020, histoire-2015, mentions, confidentialite, squarecloud,
+  comparatif, work-pro, backup-pro, sur-mesure, simulation, sources.
+- **Erreur 404** (`404.html`).
 
-Les sections sont écrites **une seule fois** dans `partials/sections/` et réutilisées sur
-plusieurs pages grâce à la balise `<!-- @include sections/offres.html -->`.
-L’en-tête et le pied de page sont dans `partials/header.html` et `partials/footer.html`.
+Les adresses sont sans extension (`/lxc`, `/contact`…). Les anciennes adresses de la V1
+(`/lxc-vps.html`, `/a-propos.html`) redirigent vers les nouvelles.
+
+### Modifier le texte d’une page intérieure
+
+Tout le texte des pages intérieures est dans **`content/pages.js`**, un seul fichier.
+Le script `scripts/build-pages.mjs` en génère les fichiers HTML (`lxc.html`, `vm.html`…). Il est lancé
+automatiquement par `npm run dev` et `npm run build`, ou à la main avec `npm run pages`.
+Ne modifiez pas les fichiers HTML générés : ils seraient écrasés.
+
+L’en-tête, le pied de page et le bandeau jaune « Un doute ? Parlons-en. » sont communs à toutes les pages
+(`partials/header.html`, `partials/footer.html`, `scripts/build-pages.mjs`).
 
 ## Installation
 
@@ -69,17 +77,16 @@ pré-remplissent le sujet de la demande.
 
 ## À compléter
 
-- **Adresse de SQUARECLOUD** (espace client) : à renseigner dans `src/main.js` (`SQUARECLOUD_URL`).
-  En attendant, le lien ouvre le formulaire de rappel.
-- **Mentions légales** et **politique de confidentialité** : pages à créer (liens du pied de page).
-- **VM, Mails, Domaines, offre CWP** : la maquette n’a pas de contenu dédié. Ces liens mènent pour l’instant
-  au comparatif ou au formulaire de rappel avec le bon sujet.
+- **Textes « maquette / à confirmer »** : la maquette Figma signale beaucoup d’informations non vérifiées (offres MICRO, CWP, mentions légales…). Une fois validées par Square, il suffit de corriger `content/pages.js`.
 - **Envoi des demandes par e-mail** : aujourd’hui elles sont enregistrées dans un fichier sur le serveur.
 
 ## Structure
 
 ```
-├── index.html, lxc-vps.html, support.html, a-propos.html, 404.html
+├── index.html, 404.html
+├── *.html               pages intérieures (générées)
+├── content/pages.js     texte des pages intérieures
+├── scripts/             génération des pages
 ├── partials/            en-tête, pied de page et sections partagées
 ├── public/images/       logo, mascotte hotline, carte de la Nouvelle-Calédonie
 ├── src/main.js          menu mobile, animations d’apparition, formulaire

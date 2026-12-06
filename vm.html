@@ -1,0 +1,76 @@
+<!doctype html>
+<!-- Fichier généré par scripts/build-pages.mjs à partir de content/pages.js : ne pas modifier à la main. -->
+<html lang="fr">
+  <head>
+    <!-- @include head.html -->
+    <title>Machines virtuelles | Square</title>
+    <meta name="description" content="Machine virtuelle ou conteneur LXC : comprenez les différences avant de définir votre configuration avec Square." />
+  </head>
+  <body data-page="vm" data-nav-active="vm">
+    <!-- @include header.html -->
+    <main id="contenu">
+      <section class="page-hero page-hero--inner section--dark" aria-labelledby="page-titre">
+        <div class="container">
+          <a class="btn btn--navy btn--back" href="/"><span aria-hidden="true">←</span> Accueil</a>
+          <p class="page-hero__eyebrow">MACHINES VIRTUELLES</p>
+          <h1 class="page-hero__title" id="page-titre">Votre environnement.<br />Vos besoins.</h1>
+          <p class="page-hero__lead">Comprenez les différences entre une machine virtuelle et un conteneur avant de définir votre configuration.</p>
+          <div class="hero__actions">
+            <a class="btn btn--orange btn--lg" href="/sur-mesure">Décrire mon besoin <span aria-hidden="true">→</span></a>
+            <a class="btn btn--navy btn--lg" href="/sources">Sources et conditions</a>
+          </div>
+        </div>
+      </section>
+
+      <div class="info-body">
+        <div class="container">
+        <section class="info-block reveal" aria-labelledby="bloc-1">
+          <h2 class="info-block__title" id="bloc-1">Ce qu’est une machine virtuelle</h2>
+          <p class="info-block__text">Une machine virtuelle exécute un système d’exploitation dans un environnement virtualisé. Contrairement au conteneur LXC, elle peut disposer de son propre noyau. Le système effectivement disponible dépend du fournisseur et de la configuration.</p>
+        </section>
+        <section class="info-block reveal" aria-labelledby="bloc-2">
+          <h2 class="info-block__title" id="bloc-2">Définir votre configuration</h2>
+          <dl class="info-rows">
+            <div class="info-row"><dt>Système</dt><dd>Indiquez la distribution Linux ou la version Windows souhaitée ; compatibilité et licences à confirmer.</dd></div>
+            <div class="info-row"><dt>Calcul et mémoire</dt><dd>Décrivez vos applications, le nombre d’utilisateurs et les ressources minimales requises.</dd></div>
+            <div class="info-row"><dt>Disques et réseau</dt><dd>Précisez le volume utile, la croissance prévue, les besoins d’adresses IP et les flux à autoriser.</dd></div>
+            <div class="info-row"><dt>Exploitation</dt><dd>Convenez de la gestion des mises à jour, des sauvegardes et des responsabilités d’administration.</dd></div>
+          </dl>
+        </section>
+        <section class="info-block reveal" aria-labelledby="bloc-3">
+          <h2 class="info-block__title" id="bloc-3">Offre commerciale à confirmer</h2>
+          <p class="info-block__text">Aucun catalogue VM actuel, tarif, SLA, délai de livraison ni licence incluse n’a été retrouvé dans les pages officielles consultées. Cette page ne promet donc ni Windows inclus, ni Docker pris en charge, ni déploiement automatique.</p>
+          <p class="info-block__cta"><a class="btn btn--orange" href="/sur-mesure">Demander une proposition <span aria-hidden="true">→</span></a></p>
+        </section>
+        <section class="info-block reveal" aria-labelledby="bloc-4">
+          <h2 class="info-block__title" id="bloc-4">Comparer les approches</h2>
+          <div class="info-cards info-cards--2">
+            <article class="info-card">
+              <h3 class="info-card__title">LXC</h3>
+              <p class="info-card__text">Un conteneur Linux partage le noyau de l’hôte.</p>
+              <a class="btn btn--orange" href="/lxc">Découvrir le LXC <span aria-hidden="true">→</span></a>
+            </article>
+            <article class="info-card">
+              <h3 class="info-card__title">Comparatif technique</h3>
+              <p class="info-card__text">Comprendre l’isolation, les systèmes et les responsabilités.</p>
+              <a class="btn btn--orange" href="/comparatif">Comparer <span aria-hidden="true">→</span></a>
+            </article>
+          </div>
+        </section>
+        </div>
+      </div>
+
+      <section class="accompagnement" aria-labelledby="accompagnement-titre">
+        <div class="container">
+          <h2 class="accompagnement__title" id="accompagnement-titre">Un doute ? Parlons-en.</h2>
+          <p class="accompagnement__text">Square · <a href="tel:+687270802">+687 27 08 02</a> · <a href="mailto:info@square.nc">info@square.nc</a><br />Lundi–vendredi : 7 h 45–12 h et 13 h–16 h 45 · Nouméa</p>
+          <div class="accompagnement__actions">
+            <a class="btn btn--orange btn--lg" href="/contact">Nous contacter <span aria-hidden="true">→</span></a>
+            <a class="btn btn--navy btn--lg" href="/choisir">Choisir une solution</a>
+          </div>
+        </div>
+      </section>
+    </main>
+    <!-- @include footer.html -->
+  </body>
+</html>

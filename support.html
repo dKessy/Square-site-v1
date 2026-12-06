@@ -1,16 +1,79 @@
 <!doctype html>
+<!-- Fichier généré par scripts/build-pages.mjs à partir de content/pages.js : ne pas modifier à la main. -->
 <html lang="fr">
   <head>
     <!-- @include head.html -->
-    <title>Support technique — Une équipe à Nouméa | Square</title>
-    <meta name="description" content="Un vrai support, de vraies personnes. L’équipe Square vous aide à choisir la bonne formule et vous accompagne au quotidien. 27 08 02." />
+    <title>Support technique | Square</title>
+    <meta name="description" content="Contactez le support Square par téléphone, email ou portail client. Une équipe locale à Nouméa." />
   </head>
-  <body data-page="support">
+  <body data-page="support" data-nav-active="support">
     <!-- @include header.html -->
     <main id="contenu">
-      <!-- @include sections/support.html -->
-      <!-- @include sections/engagements.html -->
-      <!-- @include sections/rappel.html -->
+      <section class="page-hero page-hero--inner section--dark" aria-labelledby="page-titre">
+        <div class="container">
+          <a class="btn btn--navy btn--back" href="/"><span aria-hidden="true">←</span> Accueil</a>
+          <p class="page-hero__eyebrow">ASSISTANCE</p>
+          <h1 class="page-hero__title" id="page-titre">Un vrai échange.<br />Un interlocuteur local.</h1>
+          <p class="page-hero__lead">Retrouvez les coordonnées et le portail de support publiés par Square. Aucun délai d’intervention non confirmé n’est annoncé ici.</p>
+          <div class="hero__actions">
+            <a class="btn btn--orange btn--lg" href="/squarecloud">Accéder au portail <span aria-hidden="true">→</span></a>
+            <a class="btn btn--navy btn--lg" href="/sources">Sources et conditions</a>
+          </div>
+        </div>
+      </section>
+
+      <div class="info-body">
+        <div class="container">
+        <section class="info-block reveal" aria-labelledby="bloc-1">
+          <h2 class="info-block__title" id="bloc-1">Choisir le bon canal</h2>
+          <div class="info-cards info-cards--3">
+            <article class="info-card">
+              <h3 class="info-card__title">Téléphone</h3>
+              <p class="info-card__text">+687 27 08 02<br />Lundi–vendredi : 7 h 45–12 h<br />et 13 h–16 h 45 (horaires publiés).</p>
+              <a class="btn btn--orange" href="tel:+687270802">Appeler <span aria-hidden="true">→</span></a>
+            </article>
+            <article class="info-card">
+              <h3 class="info-card__title">Email</h3>
+              <p class="info-card__text">info@square.nc<br />Décrivez le service concerné et les symptômes, sans communiquer de mot de passe.</p>
+              <a class="btn btn--orange" href="mailto:info@square.nc">Écrire à Square <span aria-hidden="true">→</span></a>
+            </article>
+            <article class="info-card">
+              <h3 class="info-card__title">Portail client</h3>
+              <p class="info-card__text">Le lien officiel « Espace Client » ouvre un portail de support avec connexion et récupération de mot de passe.</p>
+              <a class="btn btn--orange" href="/squarecloud">Accéder au portail <span aria-hidden="true">→</span></a>
+            </article>
+          </div>
+        </section>
+        <section class="info-block reveal" aria-labelledby="bloc-2">
+          <h2 class="info-block__title" id="bloc-2">Préparer votre demande</h2>
+          <dl class="info-rows">
+            <div class="info-row"><dt>Identifier</dt><dd>Nom de l’entreprise, coordonnées de retour et service concerné.</dd></div>
+            <div class="info-row"><dt>Décrire</dt><dd>Message d’erreur exact, contexte, date et heure, impact et utilisateurs affectés.</dd></div>
+            <div class="info-row"><dt>Documenter</dt><dd>Captures expurgées de données sensibles et étapes de reproduction, si disponibles.</dd></div>
+            <div class="info-row"><dt>Protéger</dt><dd>Ne transmettez pas de mot de passe, de clé privée ou de code de double authentification.</dd></div>
+          </dl>
+        </section>
+        <section class="info-block reveal" aria-labelledby="bloc-3">
+          <h2 class="info-block__title" id="bloc-3">Périmètre et délais</h2>
+          <p class="info-block__text">Le site annonce un accompagnement technique, notamment avec Work Pro et Email Pro. Aucun service autonome de support 24 h/24, délai garanti de réponse ou SLA chiffré n’a été retrouvé dans les sources consultées. Vérifiez les engagements de votre contrat.</p>
+        </section>
+        <section class="info-block reveal" aria-labelledby="bloc-4">
+          <h2 class="info-block__title" id="bloc-4">Contact officiel</h2>
+          <p class="info-block__cta"><a class="btn btn--orange" href="https://www.square.nc/contact/" target="_blank" rel="noopener">Ouvrir la page Contact <span aria-hidden="true">↗</span></a></p>
+        </section>
+        </div>
+      </div>
+
+      <section class="accompagnement" aria-labelledby="accompagnement-titre">
+        <div class="container">
+          <h2 class="accompagnement__title" id="accompagnement-titre">Un doute ? Parlons-en.</h2>
+          <p class="accompagnement__text">Square · <a href="tel:+687270802">+687 27 08 02</a> · <a href="mailto:info@square.nc">info@square.nc</a><br />Lundi–vendredi : 7 h 45–12 h et 13 h–16 h 45 · Nouméa</p>
+          <div class="accompagnement__actions">
+            <a class="btn btn--orange btn--lg" href="/contact">Nous contacter <span aria-hidden="true">→</span></a>
+            <a class="btn btn--navy btn--lg" href="/choisir">Choisir une solution</a>
+          </div>
+        </div>
+      </section>
     </main>
     <!-- @include footer.html -->
   </body>

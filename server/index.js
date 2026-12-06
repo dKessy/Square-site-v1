@@ -22,6 +22,10 @@ app.set('trust proxy', true);
 
 app.use('/api', createApiRouter());
 
+// Anciennes adresses de la V1
+const redirects = { '/lxc-vps.html': '/lxc', '/a-propos.html': '/square', '/support.html': '/support' };
+app.get(Object.keys(redirects), (req, res) => res.redirect(301, redirects[req.path]));
+
 // Fichiers versionnés par Vite : cache long. Pages HTML : toujours revalidées.
 app.use('/assets', express.static(path.join(distDir, 'assets'), { immutable: true, maxAge: '1y' }));
 app.use(express.static(distDir, { extensions: ['html'], maxAge: '1h', setHeaders: (res, file) => {

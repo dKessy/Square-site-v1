@@ -1,13 +1,11 @@
 import '@fontsource-variable/inter';
 import './styles/main.css';
 
-const page = document.body.dataset.page;
-
 /* ---------- Navigation : lien actif ---------- */
-document.querySelectorAll('[data-nav-page]').forEach((link) => {
-  if (link.dataset.navPage === page && !link.hash) link.setAttribute('aria-current', 'page');
-});
-document.querySelectorAll(`[data-hide-on="${page}"]`).forEach((el) => el.remove());
+const activeKey = document.body.dataset.navActive;
+if (activeKey) {
+  document.querySelectorAll(`[data-nav-key="${activeKey}"]`).forEach((link) => link.setAttribute('aria-current', 'page'));
+}
 
 /* ---------- En-tête : ombre au défilement ---------- */
 const header = document.querySelector('[data-header]');
@@ -48,18 +46,6 @@ if ('IntersectionObserver' in window) {
 } else {
   reveals.forEach((el) => el.classList.add('is-visible'));
 }
-
-/* ---------- Lien SQUARECLOUD (adresse à renseigner) ---------- */
-const SQUARECLOUD_URL = ''; // ex. 'https://…' — laissé vide tant que l'adresse n'est pas connue
-document.querySelectorAll('[data-squarecloud]').forEach((link) => {
-  if (SQUARECLOUD_URL) {
-    link.href = SQUARECLOUD_URL;
-    link.target = '_blank';
-    link.rel = 'noopener';
-  } else {
-    link.href = '/support.html?sujet=Espace%20client%20SQUARECLOUD#rappel';
-  }
-});
 
 /* ---------- Formulaire de rappel ---------- */
 const form = document.querySelector('[data-callback-form]');

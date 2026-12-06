@@ -121,7 +121,7 @@ button, input { font: inherit; }
 .site-nav__links a:hover::after, .site-nav__links a[aria-current='page']::after { transform: scaleX(1); }
 .site-nav__actions { display: flex; align-items: center; gap: clamp(20px, 4vw, 76px); }
 .link-external { font-size: 13px; font-weight: 600; color: var(--ink); letter-spacing: 0.01em; }
-.link-external:hover { color: var(--orange-text); }
+.link-external:hover, .link-external[aria-current='page'] { color: var(--orange-text); }
 .site-nav__actions .btn { min-width: 146px; min-height: 50px; font-size: 15px; }
 
 .nav-toggle { display: none; margin-left: auto; width: 44px; height: 44px; border: 0; background: transparent; cursor: pointer; padding: 10px; flex-direction: column; justify-content: center; gap: 6px; }
@@ -268,7 +268,7 @@ button, input { font: inherit; }
 /* ---------- Pied de page ---------- */
 .site-footer { background: var(--navy-950); color: var(--white); padding-top: 50px; }
 .site-footer__grid { display: grid; grid-template-columns: minmax(0, 2.25fr) repeat(3, minmax(0, 1fr)); gap: 32px; padding-bottom: 50px; border-bottom: 1px solid var(--line-dark); }
-.site-footer__name { font-size: 31px; font-weight: 700; line-height: 1.2; letter-spacing: 0.01em; }
+.site-footer__name { display: inline-block; font-size: 31px; font-weight: 700; line-height: 1.2; letter-spacing: 0.01em; }
 .site-footer__slogan { margin-top: 4px; font-size: 19px; font-weight: 500; color: var(--orange); }
 .site-footer__since { margin-top: 20px; font-size: 14px; color: var(--light); }
 .site-footer__title { font-size: 15px; font-weight: 600; margin-bottom: 22px; }
@@ -286,6 +286,52 @@ button, input { font: inherit; }
 .page-hero__lead { margin-top: 24px; max-width: 640px; font-size: clamp(16px, 1.3vw, 19px); color: var(--light); }
 .page-hero .hero__note { margin-top: 28px; }
 
+/* Pages intérieures générées (frames « Square / … » du Figma) */
+.page-hero--inner { padding-block: 36px 56px; }
+.btn--back { min-height: 54px; padding: 17px 24px; background: #232434; }
+.page-hero__eyebrow { margin-top: 22px; font-size: 13px; font-weight: 600; letter-spacing: 0.01em; color: var(--orange); }
+.page-hero--inner .page-hero__title { margin-top: 22px; font-size: clamp(36px, 3.9vw, 56px); line-height: 1.35; letter-spacing: 0; }
+.page-hero--inner .page-hero__lead { margin-top: 22px; max-width: 950px; line-height: 1.35; }
+.page-hero--inner .hero__actions { margin-top: 22px; gap: 24px; }
+.page-hero--inner .hero__actions .btn { padding: 17px 24px; }
+.page-hero--inner .btn--navy { background: #232434; }
+
+.info-body { padding-block: 56px; }
+.info-body .container > * + * { margin-top: 48px; }
+.info-block { display: flex; flex-direction: column; gap: 20px; }
+.info-block__title { font-size: clamp(26px, 2.3vw, 32px); font-weight: 600; line-height: 1.45; color: var(--navy-950); }
+.info-block__text { font-size: clamp(16px, 1.3vw, 18px); line-height: 1.45; color: #53596b; max-width: 1200px; }
+.info-block__cta .btn { padding: 15px 22px; line-height: 1.45; }
+
+.info-rows { display: flex; flex-direction: column; gap: 20px; }
+.info-row { display: grid; grid-template-columns: 300px minmax(0, 1fr); gap: 20px; padding: 20px 24px; background: var(--surface-blue); font-size: 17px; line-height: 1.45; }
+.info-row dt { font-weight: 600; color: var(--navy-950); }
+.info-row dd { color: #53596b; overflow-wrap: anywhere; }
+.info-row dd a { color: var(--orange-text); text-decoration: underline; text-underline-offset: 3px; }
+
+.info-cards { display: grid; gap: 24px; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.info-cards--2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.info-cards--1 { grid-template-columns: minmax(0, 1fr); }
+.info-card { display: flex; flex-direction: column; align-items: flex-start; gap: 20px; padding: 28px; border-radius: var(--radius-l); background: var(--surface-blue); transition: transform 0.3s var(--ease), box-shadow 0.3s var(--ease); }
+.info-card:hover { transform: translateY(-3px); box-shadow: 0 18px 40px -28px rgba(19, 20, 34, 0.45); }
+.info-card__title { font-size: clamp(22px, 1.9vw, 26px); font-weight: 600; line-height: 1.45; color: var(--navy-950); }
+.info-card__text { font-size: 17px; line-height: 1.45; color: #53596b; flex: 1; }
+.info-card .btn { padding: 15px 22px; line-height: 1.45; }
+
+.accompagnement { background: var(--yellow); padding-block: 40px; }
+.accompagnement .container { display: flex; flex-direction: column; gap: 18px; }
+.accompagnement__title { font-size: clamp(24px, 2.2vw, 30px); font-weight: 600; line-height: 1.35; color: var(--navy-950); }
+.accompagnement__text { font-size: 17px; line-height: 1.35; color: var(--navy-950); }
+.accompagnement__text a:hover { text-decoration: underline; }
+.accompagnement__actions { display: flex; flex-wrap: wrap; gap: 24px; }
+.accompagnement__actions .btn { padding: 17px 24px; }
+.accompagnement .btn--navy { background: #232434; }
+
+.news-card { position: relative; }
+.news-card__link::after { content: ''; position: absolute; inset: 0; border-radius: inherit; }
+.news-card__link:hover { color: var(--orange-text); }
+.site-footer__extra { margin-top: 10px; }
+
 /* ---------- Animations ---------- */
 .js .reveal { opacity: 0; transform: translateY(24px); transition: opacity 0.7s var(--ease), transform 0.7s var(--ease); transition-delay: var(--reveal-delay, 0ms); }
 .js .reveal.is-visible { opacity: 1; transform: none; }
@@ -295,7 +341,7 @@ button, input { font: inherit; }
   html { scroll-behavior: auto; }
   .js .reveal { opacity: 1; transform: none; transition: none; }
   .mascot, .dot { animation: none; }
-  .btn, .need, .offer, .news-card { transition: none; }
+  .btn, .need, .offer, .news-card, .info-card { transition: none; }
 }
 
 /* ---------- Responsive ---------- */
@@ -335,6 +381,8 @@ button, input { font: inherit; }
   .mascot { width: 200px; }
   .caledonie__map img { width: min(100%, 340px); }
   .news { grid-template-columns: 1fr 1fr; }
+  .info-cards { grid-template-columns: 1fr; }
+  .info-row { grid-template-columns: 220px minmax(0, 1fr); }
   .site-footer__grid { grid-template-columns: 1fr 1fr; }
   .site-footer__brand { grid-column: 1 / -1; }
   .site-footer__legal p:last-child { margin-right: 0; }
@@ -356,4 +404,7 @@ button, input { font: inherit; }
   .compare__table tbody th { width: 30%; }
   .callback-form { padding: 22px 18px; }
   .site-footer__grid { grid-template-columns: 1fr; }
+  .info-row { grid-template-columns: 1fr; gap: 6px; padding: 16px 18px; font-size: 16px; }
+  .info-card { padding: 22px; }
+  .page-hero--inner .hero__actions .btn, .accompagnement__actions .btn { flex: 1 1 100%; }
 }
