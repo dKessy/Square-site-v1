@@ -68,6 +68,10 @@ npm run pm2:start
 Autres commandes : `npm run pm2:restart` (après une mise à jour), `npm run pm2:stop`, `npm run pm2:logs`.
 Pour relancer le site automatiquement au redémarrage de la machine : `pm2 save`, puis `pm2 startup`.
 
+### Sur un serveur (VM Debian + Nginx + SSL)
+
+Voir le guide pas à pas **[deploy/DEPLOIEMENT.md](deploy/DEPLOIEMENT.md)** et la configuration Nginx `deploy/nginx-square.conf`.
+
 ## Formulaire « Faites-vous rappeler »
 
 Le formulaire envoie les demandes à `POST /api/rappel` (`server/api.js`).
@@ -93,5 +97,6 @@ pré-remplissent le sujet de la demande.
 ├── src/styles/main.css  styles (couleurs et tailles relevées dans Figma)
 ├── server/              serveur Express + API
 ├── vite.config.js       pages et inclusion des partials
+├── deploy/              guide de mise en ligne et configuration Nginx
 └── ecosystem.config.cjs configuration pm2
 ```

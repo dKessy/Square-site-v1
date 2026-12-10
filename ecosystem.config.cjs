@@ -12,6 +12,8 @@ module.exports = {
       env: {
         NODE_ENV: 'production',
         PORT: 3000,
+        // Écoute uniquement en local : c'est Nginx qui reçoit les visiteurs et transmet au site.
+        HOST: '127.0.0.1',
       },
     },
   ],
