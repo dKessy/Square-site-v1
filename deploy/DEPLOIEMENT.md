@@ -12,6 +12,20 @@ Ressources : 1 vCPU et 1 Go de RAM suffisent (le site consomme environ 40 Mo).
 Les commandes de ce guide se lancent en **root**. Celles qui commencent par `sudo -u square` s'exécutent
 en tant qu'utilisateur `square`, sous lequel tourne le site (plus sûr que root).
 
+## Installation rapide (une seule commande)
+
+Sur la VM Debian 13, en **root** :
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/dKessy/Square-site-v1/main/deploy/install.sh -o install.sh && bash install.sh
+```
+
+Le script installe tout (Node.js, pm2, le site), le lance et le relance au démarrage de la VM.
+À la fin, il affiche l'adresse à mettre dans Nginx Proxy Manager (`http://IP-DE-LA-VM:3000`).
+**Pour mettre le site à jour plus tard, relancez simplement `bash install.sh`.**
+
+Le détail des étapes, si vous préférez les faire à la main, suit ci-dessous.
+
 ---
 
 ## 1. Paquets à installer
