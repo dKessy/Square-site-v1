@@ -57,11 +57,11 @@ adduser --system --group --home /srv/square square
 ```
 
 ```bash
-sudo -u square git clone https://github.com/dKessy/square-site-v1.git /srv/square/site
+sudo -u square git clone https://github.com/dKessy/Square-site-v1.git /srv/square/site
 ```
 
 Si le dépôt est privé, utilisez une « deploy key » GitHub (clé SSH en lecture seule) et l'adresse
-`git@github.com:dKessy/square-site-v1.git`.
+`git@github.com:dKessy/Square-site-v1.git`.
 
 ## 4. Installation et lancement
 
