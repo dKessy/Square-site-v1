@@ -68,9 +68,9 @@ npm run pm2:start
 Autres commandes : `npm run pm2:restart` (après une mise à jour), `npm run pm2:stop`, `npm run pm2:logs`.
 Pour relancer le site automatiquement au redémarrage de la machine : `pm2 save`, puis `pm2 startup`.
 
-### Sur un serveur (VM Debian + Nginx + SSL)
+### Sur un serveur (VM Debian + Nginx Proxy Manager)
 
-Voir le guide pas à pas **[deploy/DEPLOIEMENT.md](deploy/DEPLOIEMENT.md)** et la configuration Nginx `deploy/nginx-square.conf`.
+Voir le guide pas à pas **[deploy/DEPLOIEMENT.md](deploy/DEPLOIEMENT.md)** (Nginx Proxy Manager, ou Nginx classique avec `deploy/nginx-square.conf`).
 
 ## Formulaire « Faites-vous rappeler »
 
