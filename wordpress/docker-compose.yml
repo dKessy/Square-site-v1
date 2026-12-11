@@ -1,0 +1,44 @@
+# Site Square sous WordPress — lancement : docker compose up -d
+# Réglages (mots de passe, port) : fichier .env à côté de ce fichier (voir .env.example).
+services:
+  db:
+    image: mariadb:11
+    restart: unless-stopped
+    environment:
+      MARIADB_DATABASE: wordpress
+      MARIADB_USER: wordpress
+      MARIADB_PASSWORD: ${DB_PASSWORD:?Renseignez DB_PASSWORD dans .env}
+      MARIADB_ROOT_PASSWORD: ${DB_ROOT_PASSWORD:?Renseignez DB_ROOT_PASSWORD dans .env}
+    volumes:
+      - db:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+
+  wordpress:
+    image: wordpress:php8.3-apache
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    ports:
+      - "${WP_PORT:-8080}:80"
+    environment:
+      WORDPRESS_DB_HOST: db
+      WORDPRESS_DB_NAME: wordpress
+      WORDPRESS_DB_USER: wordpress
+      WORDPRESS_DB_PASSWORD: ${DB_PASSWORD}
+      # Derrière Nginx Proxy Manager en HTTPS : WordPress sait qu'il est servi en https
+      WORDPRESS_CONFIG_EXTRA: |
+        if (($$_SERVER['HTTP_X_FORWARDED_PROTO'] ?? '') === 'https') { $$_SERVER['HTTPS'] = 'on'; }
+    volumes:
+      - wordpress:/var/www/html
+      # Le thème Square vient directement du dépôt : un « git pull » le met à jour
+      - ./square:/var/www/html/wp-content/themes/square:ro
+      - ./php-uploads.ini:/usr/local/etc/php/conf.d/uploads.ini:ro
+
+volumes:
+  db:
+  wordpress:

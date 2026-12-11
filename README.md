@@ -6,6 +6,8 @@ Site de **Square, hébergement cloud calédonien**, intégré depuis la maquette
 Outils : **Vite** (développement et build), **Node.js + Express** (serveur de production et API),
 **pm2** (maintien du serveur en ligne), **npm**.
 
+> **Version WordPress** : ce dossier `wordpress/` (branche `wordpress`) contient le même site sous forme de thème WordPress, modifiable depuis l'admin. Voir [wordpress/README.md](wordpress/README.md).
+
 ## Pages
 
 - **Accueil** (`index.html`) : toutes les sections de la maquette d’accueil. Elles sont écrites dans `partials/sections/`.

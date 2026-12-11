@@ -1,0 +1,143 @@
+[
+  {
+    "slug": "accueil",
+    "title": "Accueil",
+    "description": "Hébergement cloud en Nouvelle-Calédonie : VPS LXC, VPS complet, sites web, e-mails et noms de domaine. Données à Nouméa, support humain."
+  },
+  {
+    "slug": "choisir",
+    "title": "Choisir mon offre",
+    "description": "Hébergement, messagerie, sauvegarde : choisissez un besoin et explorez les solutions Square."
+  },
+  {
+    "slug": "vm",
+    "title": "Machines virtuelles",
+    "description": "Machine virtuelle ou conteneur LXC : comprenez les différences avant de définir votre configuration avec Square.",
+    "nav": "vm"
+  },
+  {
+    "slug": "lxc",
+    "title": "Hébergement LXC",
+    "description": "Les configurations VPS LXC MICRO1G, MICRO2G et MICRO4G de Square, hébergées en Nouvelle-Calédonie.",
+    "nav": "lxc"
+  },
+  {
+    "slug": "micro1g",
+    "title": "MICRO1G",
+    "description": "MICRO1G : 1 vCPU, 1 Go DDR4, 10 Go SSD. Configuration de référence, conditions à confirmer auprès de Square.",
+    "nav": "lxc"
+  },
+  {
+    "slug": "micro2g",
+    "title": "MICRO2G",
+    "description": "MICRO2G : 2 vCPU, 2 Go DDR4, 30 Go SSD. Configuration de référence, conditions à confirmer auprès de Square.",
+    "nav": "lxc"
+  },
+  {
+    "slug": "micro4g",
+    "title": "MICRO4G",
+    "description": "MICRO4G : 2 vCPU, 4 Go DDR4, 50 Go SSD. Configuration de référence, conditions à confirmer auprès de Square.",
+    "nav": "lxc"
+  },
+  {
+    "slug": "site-web",
+    "title": "Hébergement de sites web",
+    "description": "WordPress, PHP, création ou migration : préparez votre projet d’hébergement de site avec Square.",
+    "nav": "site-web"
+  },
+  {
+    "slug": "mails",
+    "title": "Email Pro",
+    "description": "Email Pro : une adresse professionnelle à votre nom de domaine, webmail et antispam, hébergée en Nouvelle-Calédonie.",
+    "nav": "mails"
+  },
+  {
+    "slug": "domaines",
+    "title": "Noms de domaine",
+    "description": "Enregistrement, transfert ou configuration de votre nom de domaine, dont les .nc, avec Square.",
+    "nav": "domaines"
+  },
+  {
+    "slug": "support",
+    "title": "Support technique",
+    "description": "Contactez le support Square par téléphone, email ou portail client. Une équipe locale à Nouméa.",
+    "nav": "support"
+  },
+  {
+    "slug": "contact",
+    "title": "Nous contacter",
+    "description": "Coordonnées de Square à Nouméa : téléphone, email, adresse et horaires."
+  },
+  {
+    "slug": "rappel",
+    "title": "Être rappelé",
+    "description": "Laissez votre nom et votre numéro : un technico-commercial Square vous rappelle."
+  },
+  {
+    "slug": "square",
+    "title": "À propos de Square",
+    "description": "Square, le cloud calédonien depuis 1999 : travail à distance, sauvegarde et messagerie pour les entreprises de Nouvelle-Calédonie."
+  },
+  {
+    "slug": "histoire-2022",
+    "title": "2022 · Implantation à Tahiti",
+    "description": "En 2022, Square indique s’implanter à Tahiti. Un repère de son histoire publié sur son site officiel."
+  },
+  {
+    "slug": "histoire-2020",
+    "title": "2020 · Domaines .nc",
+    "description": "En 2020, l’OPT confie à Square la gestion des noms de domaine en .nc, selon la frise historique officielle."
+  },
+  {
+    "slug": "histoire-2015",
+    "title": "2015 · Deuxième datacenter",
+    "description": "En 2015, Square indique créer un deuxième datacenter pour renforcer la sécurité des données de ses clients."
+  },
+  {
+    "slug": "mentions",
+    "title": "Mentions légales",
+    "description": "Mentions légales du site Square."
+  },
+  {
+    "slug": "confidentialite",
+    "title": "Confidentialité",
+    "description": "Synthèse de la politique de confidentialité publiée par Square."
+  },
+  {
+    "slug": "squarecloud",
+    "title": "Espace client",
+    "description": "Accédez au portail de support client de Square.",
+    "nav": "squarecloud"
+  },
+  {
+    "slug": "comparatif",
+    "title": "Comparer LXC et VM",
+    "description": "LXC ou machine virtuelle : les différences techniques pour bien choisir votre hébergement.",
+    "nav": "vm"
+  },
+  {
+    "slug": "work-pro",
+    "title": "Work Pro",
+    "description": "Work Pro : accédez à vos logiciels et données par Internet, par poste ou par application, hébergés en Nouvelle-Calédonie."
+  },
+  {
+    "slug": "backup-pro",
+    "title": "Backup Pro",
+    "description": "Backup Pro : sauvegarde de postes, NAS et serveurs dans deux proxicenter® en Nouvelle-Calédonie."
+  },
+  {
+    "slug": "sur-mesure",
+    "title": "Votre projet sur mesure",
+    "description": "Préparez votre brief pour obtenir de Square une proposition d’hébergement adaptée."
+  },
+  {
+    "slug": "simulation",
+    "title": "Démonstration du formulaire",
+    "description": "Fin du parcours de démonstration : aucune demande n’est envoyée."
+  },
+  {
+    "slug": "sources",
+    "title": "Sources et informations à confirmer",
+    "description": "Les sources officielles utilisées pour ce site et les informations qui restent à confirmer par Square."
+  }
+]
