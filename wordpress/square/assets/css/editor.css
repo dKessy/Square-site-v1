@@ -1,0 +1,31 @@
+/* Ajustements propres à l'éditeur de pages (sans effet sur le site) */
+/* Les éléments animés à l'apparition restent visibles pendant la modification */
+.reveal { opacity: 1 !important; transform: none !important; }
+/* Le titre de la page (« Accueil ») ne fait pas partie du design : discret dans l'éditeur */
+.editor-post-title { font-size: 18px !important; color: #616675; padding-inline: var(--gutter); }
+/* Le contenu occupe toute la largeur, comme sur le site */
+.is-root-container > * { max-width: none !important; }
+.wp-block-group.page-hero--inner, .wp-block-group.info-body { margin-inline: 0 !important; }
+
+/* Même disposition que sur le site : les conteneurs ajoutés par l'éditeur ne comptent pas */
+.wp-block-group__inner-container,
+.wp-block-group > .block-editor-inner-blocks,
+.wp-block-group > .block-editor-inner-blocks > .block-editor-block-list__layout { display: contents; }
+.wp-block-group > *, .wp-block-group__inner-container > * { margin-left: 0 !important; margin-right: 0 !important; }
+
+/* Boutons : orange par défaut, style « Bleu nuit » au choix (comme sur le site) */
+.wp-block-buttons { display: flex; flex-wrap: wrap; gap: 24px; }
+.wp-block-button { margin: 0; }
+.wp-block-button__link {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  min-height: 52px; padding: 15px 22px; border: 0; border-radius: 8px;
+  background: #ff8500; color: #131422;
+  font-family: inherit; font-size: 15px; font-weight: 600; line-height: 1.45; text-decoration: none;
+}
+.is-style-navy .wp-block-button__link { background: #232434; color: #fff; }
+.page-hero--inner .hero__actions { margin-top: 22px; }
+.page-hero--inner .hero__actions .wp-block-button__link { min-height: 54px; padding: 17px 24px; line-height: 1.35; }
+.info-card .wp-block-buttons { margin-top: auto; }
+
+/* Les blocs à l’intérieur des sections prennent toute la largeur, comme sur le site */
+.wp-block-group .wp-block { max-width: none !important; }

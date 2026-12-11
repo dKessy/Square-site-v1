@@ -5,7 +5,7 @@
 
 defined('ABSPATH') || exit;
 
-define('SQUARE_VERSION', '1.0.1');
+define('SQUARE_VERSION', '1.0.2');
 
 /*
  * Un autre thème nommé « Square » existe sur wordpress.org : sans ce garde-fou, WordPress proposerait
@@ -34,6 +34,9 @@ require_once __DIR__ . '/inc/setup-content.php';
 add_action('after_setup_theme', function () {
     add_theme_support('title-tag');
     add_theme_support('responsive-embeds');
+    // L'éditeur de pages affiche le même style que le site (couleurs, police, mise en page)
+    add_theme_support('editor-styles');
+    add_editor_style(['assets/css/main.css', 'assets/css/editor.css']);
     register_nav_menus(['primary' => __('Menu principal', 'square')]);
 });
 
