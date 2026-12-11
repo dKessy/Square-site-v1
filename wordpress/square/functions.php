@@ -5,7 +5,28 @@
 
 defined('ABSPATH') || exit;
 
-define('SQUARE_VERSION', '1.0.0');
+define('SQUARE_VERSION', '1.0.1');
+
+/*
+ * Un autre thème nommé « Square » existe sur wordpress.org : sans ce garde-fou, WordPress proposerait
+ * de « mettre à jour » ce thème en le remplaçant par celui-là. Les mises à jour viennent du dépôt Git.
+ */
+add_filter('site_transient_update_themes', function ($transient) {
+    if (is_object($transient) && isset($transient->response['square'])) {
+        unset($transient->response['square']);
+    }
+    return $transient;
+});
+add_filter('auto_update_theme', fn($update, $item) => (($item->theme ?? '') === 'square') ? false : $update, 10, 2);
+add_filter('http_request_args', function ($args, $url) {
+    // N'envoie pas le thème Square à wordpress.org lors de la vérification des mises à jour
+    if (str_contains($url, 'api.wordpress.org/themes/update-check') && !empty($args['body']['themes'])) {
+        $themes = json_decode($args['body']['themes'], true);
+        unset($themes['themes']['square']);
+        $args['body']['themes'] = wp_json_encode($themes);
+    }
+    return $args;
+}, 10, 2);
 
 require_once __DIR__ . '/inc/rappel.php';
 require_once __DIR__ . '/inc/setup-content.php';
